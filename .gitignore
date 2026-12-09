@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+results/
+.kaggle-cli/
+kaggle_results/
+
+.DS_Store
+.env
+kaggle/kernel-metadata.json
